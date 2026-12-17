@@ -36,7 +36,11 @@ async function bootstrap() {
       }
     });
 
+<<<<<<< HEAD
     app.useStaticAssets(join(process.cwd(), 'uploads'), { prefix: '/uploads/' })
+=======
+    app.useStaticAssets(join(process.cwd(), 'uploads'), )
+>>>>>>> 422fdd3e584a20a1875a47917950d1a9aedd3a91
 
   await app.listen(process.env.PORT ?? 3000);
 }
